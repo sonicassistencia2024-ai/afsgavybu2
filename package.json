@@ -1,0 +1,16 @@
+{
+  "name": "calculadora-rota-rapida",
+  "version": "1.0.0",
+  "description": "Calculadora de Rota, Tempo e Cobranca Rapida para Android via Capacitor e GitHub Actions",
+  "private": true,
+  "scripts": {
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}
